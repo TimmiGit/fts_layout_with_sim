@@ -1,0 +1,8 @@
+# Python
+
+# Data
+data/*.csv
+data/*.h5
+data/*.hdf5
+data/*.txt
+data/*.xlsx
